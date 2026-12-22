@@ -17,7 +17,7 @@ public class Jeu {
 
     public void emprunter() {
         if (!disponible) {
-            System.out.println("Déjà emprunté : " + titre);
+            System.out.println("Deja emprunte : " + titre);
             return;
         }
         disponible = false;
@@ -29,6 +29,6 @@ public class Jeu {
 
     @Override
     public String toString() {
-        return titre + " [" + (disponible ? "Disponible" : "Emprunté") + "]";
+        return titre + " [" + (disponible ? "Disponible" : "Emprunte") + "]";
     }
 }
