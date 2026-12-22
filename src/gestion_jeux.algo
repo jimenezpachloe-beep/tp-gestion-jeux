@@ -1,0 +1,33 @@
+ALGORITHME GestionPretsJeux
+
+STRUCTURE Jeu
+  titre : CHAINE
+  disponible : BOOLEEN
+FIN STRUCTURE
+
+FONCTION creerJeu(titre) : Jeu
+  retourner Jeu(titre = titre, disponible = VRAI)
+FIN FONCTION
+
+PROCEDURE emprunter(jeu)
+  SI NON jeu.disponible ALORS
+    afficher("Déjà emprunté : " + jeu.titre)
+    retourner
+  FIN SI
+  jeu.disponible <- FAUX
+FIN PROCEDURE
+
+PROCEDURE rendre(jeu)
+  jeu.disponible <- VRAI
+FIN PROCEDURE
+
+DEBUT
+  catan <- creerJeu("Catan")
+  wonders <- creerJeu("7 Wonders")
+
+  emprunter(catan)
+  emprunter(catan)
+  rendre(catan)
+
+  afficher(catan, wonders)
+FIN
