@@ -23,7 +23,7 @@ public class Jeu {
         disponible = false;
     }
 
-    public void rendre() {
+    public void rendre() { // remet le jeu en disponible apres un retour
         disponible = true;
     }
 
